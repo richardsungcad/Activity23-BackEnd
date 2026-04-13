@@ -1,0 +1,17 @@
+{
+    "name": "activity23/laravel-api",
+    "description": "Improved Laravel-style API for Activity23",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "scripts": {
+        "server": "php -S localhost:5000 -t ."
+    }
+}
